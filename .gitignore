@@ -1,0 +1,30 @@
+# NVIDIA models
+04-Development/NVIDIA/
+
+# Ollama models
+.ollama/
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# AI Models
+*.gguf
+*.bin
+*.onnx
+*.pt
+*.pth
+*.safetensors
+
